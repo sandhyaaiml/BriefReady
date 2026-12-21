@@ -1,0 +1,7 @@
+BriefReady - how to start
+1. Install Node.js LTS (nodejs.org) and Python (python.org, tick 'Add Python to PATH') once.
+2. Double-click start.bat
+3. First time it asks for your Gemini API key. Paste it, press Enter.
+4. Two windows open (backend + frontend). Browser opens http://localhost:5173
+Backend health: http://localhost:8000/health  (should show gemini_configured: true)
+To stop: close the two windows.
